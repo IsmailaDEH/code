@@ -1,0 +1,16 @@
+---
+id: "tapis"
+module: 6
+title: "Station 1 · Positionner la pièce"
+minutes: 35
+term: "Temps de transfert"
+def: "Durée nécessaire pour déplacer une pièce entre deux positions de référence."
+lab: ["B","Exécute le contrôleur de ligne dans un monde Webots vide. Suis la position du colis simulé en centimètres.","Réduis la vitesse de 20 à 10 cm/s. Vérifie que le temps de transfert double.","Dans la mini-usine de Flux, masque la cellule et démarre un cycle. Le journal doit signaler l’absence de pièce au poste."]
+fault: ["La boîte atteint le poste mais la pince ne part pas.","Consulte la cellule d’arrivée. La fin de la temporisation sans confirmation doit empêcher la prise."]
+practice: ["Que vaut l’erreur de position après 3 s si la vitesse réelle tombe à 18 cm/s ?","La pièce parcourt 54 cm au lieu de 60. Il manque 6 cm."]
+quiz: ["Que doit vérifier la séquence avant la prise ?","La présence et l’arrêt du tapis","Uniquement le temps écoulé","La couleur du voyant","Le temps prévu peut être faux si la pièce glisse."]
+---
+
+Le cahier des charges prévoit une seule boîte sur le tapis, arrêtée au poste de prise. À l’instant où la cellule détecte son centre, lance le déplacement calculé. Une confirmation de présence est nécessaire avant d’autoriser le bras.
+
+Le modèle adopte une vitesse constante sans glissement ni distance de freinage. Une temporisation seule ne prouve pas l’arrivée. Dans l’atelier intégré, le mouvement cesse au terme du transfert. Si la cellule est masquée, le système passe en défaut et le bras reste au repos. Note le temps et la position comme premières données de recette.

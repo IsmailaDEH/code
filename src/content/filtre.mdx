@@ -1,0 +1,16 @@
+---
+id: "filtre"
+module: 1
+title: "Séparer signal et bruit avec un filtre RC"
+minutes: 30
+term: "Fréquence de coupure"
+def: "Fréquence où le gain en amplitude tombe à environ 70,7 % du gain de bande passante pour ce filtre."
+lab: ["F","Règle une source sinusoïdale à 1 V crête et 1 kHz. Ajoute 1 kΩ en série et 159 nF vers le retour.","Affiche ensemble entrée et tension du condensateur. Attends que le transitoire s’éteigne.","Relève les crêtes à 100 Hz, 1 kHz puis 5 kHz. Attends environ 0,995, 0,707 puis 0,196 V."]
+fault: ["Les basses fréquences sont atténuées à la place des hautes.","Vérifie que la tension est prise sur C. Sur R, la même chaîne donne un passe-haut."]
+practice: ["Si C est doublée, comment évolue la coupure ?","Le produit RC double donc la coupure est divisée par deux."]
+quiz: ["À la coupure, quel rapport d’amplitudes observe-t-on ?","Environ 0,707","Exactement 0,5","Zéro","C’est le carré du rapport qui vaut un demi."]
+---
+
+Une sonde thermique varie lentement alors qu’un parasite électrique oscille vite. Un condensateur a le temps de suivre les variations lentes mais lisse les changements rapides.
+
+Place R en série et prélève la sortie aux bornes de C pour obtenir un passe-bas. Sa coupure vaut 1/(2πRC). Le gain est le rapport des amplitudes de sortie et d’entrée en régime sinusoïdal. À la coupure, la diminution vaut environ 3 dB. La phase de la sortie est également retardée.

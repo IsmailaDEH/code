@@ -1,0 +1,16 @@
+---
+id: "detection"
+module: 4
+title: "Détecter une pièce sur une ligne"
+minutes: 20
+term: "Capteur TOR"
+def: "Capteur tout ou rien qui fournit un état logique plutôt qu’une mesure continue."
+lab: ["W","Lance la suite de distances sur Uno virtuel.","Note le bit à 19, 20 puis 21 mm. Repère les changements rapides.","Remplace la condition unique par deux tests, activer à 20 ou moins et désactiver au-dessus de 22. Conserve l’état entre les tests."]
+fault: ["Une seule pièce est comptée dix fois.","Un état haut persiste sur plusieurs cycles. Compte le passage de 0 à 1, appelé front montant."]
+practice: ["Si le capteur actif à 20 mm a un seuil de sortie de 22 mm, que se passe-t-il à 21 mm en s’éloignant ?","Il reste actif. La zone intermédiaire conserve l’état précédent."]
+quiz: ["Que délivre un capteur TOR ?","Un état logique","Une distance exacte","Un couple moteur","La décision de détection est déjà prise dans le capteur."]
+---
+
+Un automate doit savoir quand une pièce arrive devant la pince. Un capteur inductif détecte certains objets métalliques sans contact. Une cellule optique utilise un faisceau lumineux.
+
+Compare la distance à une portée théorique. Ici, la frontière appartient à la zone active. Sur une machine, vibrations et bruit peuvent provoquer plusieurs changements. Une hystérésis impose un seuil différent au retour, par exemple activer à 20 mm et désactiver au-delà de 22 mm.

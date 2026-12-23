@@ -1,0 +1,16 @@
+---
+id: "ros"
+module: 5
+title: "ROS 2 et circulation des messages"
+minutes: 40
+term: "Topic"
+def: "Canal nommé et typé par lequel des nœuds ROS 2 publient et reçoivent des messages."
+lab: ["B","Exécute dans Webots la file Python fournie. C’est une analogie locale de KEEP_LAST, sans installation de ROS.","Compare la liste publiée et les deux instants encore disponibles à la reprise.","Change la profondeur à 3. Pour la manipulation ROS 2 réelle, suis ensuite l’encadré avec les deux terminaux."]
+fault: ["Le topic existe mais aucun message n’arrive.","Vérifie d’abord nom et type, puis la compatibilité des profils QoS et le domaine de communication."]
+practice: ["À 10 Hz sur une pause de 450 ms, quels instants sont publiés ?","0, 100, 200, 300 et 400 ms. Une profondeur de deux ne conserve que 300 et 400 ms dans le modèle."]
+quiz: ["Quelle interface convient à un déplacement long avec retour d’avancement ?","Une action","Un simple paramètre","Un nom de nœud","Une action permet suivi, résultat et demande d’annulation."]
+---
+
+Un robot sépare souvent perception, planification et commande. Dans ROS 2, un nœud publie par exemple une vitesse sur un topic. Un abonné doit connaître le nom, le type et des politiques de qualité de service compatibles. Un service traite une requête avec réponse. Une action suit une tâche longue annulable.
+
+Le simulateur compte les publications à partir de t = 0 inclus jusqu’à la reprise exclue. Une file KEEP_LAST de profondeur limitée ne garde que les plus récentes. Ce modèle de producteur périodique n’émule ni DDS ni la fiabilité du transport. Pour une vitesse, l’âge du message est souvent plus important que l’exhaustivité.

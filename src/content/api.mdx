@@ -1,0 +1,16 @@
+---
+id: "api"
+module: 4
+title: "Le cycle de l’automate programmable"
+minutes: 25
+term: "Scrutation"
+def: "Cycle de lecture des entrées, calcul du programme puis mise à jour des sorties."
+lab: ["W","Simule vingt phases de départ d’une impulsion sur l’Uno virtuel.","Lis combien de positions sont visibles pour 5 ms sur 20 ms.","Porte la largeur à 20 ms et relance. Toutes les phases doivent être détectées."]
+fault: ["Le voyant du détecteur clignote, le compteur logiciel reste à zéro.","Cherche d’abord une impulsion plus courte que le cycle ou le filtre d’entrée."]
+practice: ["Si la durée est 8 ms et le cycle 10 ms, quelle est la probabilité idéale de manquer le front et toute l’impulsion ?","La probabilité de lecture vaut 80 %. Son complément vaut 20 %."]
+quiz: ["Où peut disparaître une impulsion courte ?","Entre deux lectures des entrées","Dans la constante du moteur","Dans la résolution de l’écran uniquement","Le programme ne voit pas un changement entièrement situé entre deux échantillons."]
+---
+
+Un automate programmable industriel, ou API, photographie ses entrées à intervalles réguliers. Une impulsion peut apparaître et disparaître entre deux photos.
+
+Le programme travaille souvent sur une image mémoire des entrées. Pour une lecture parfaite toutes les T millisecondes et un départ aléatoire uniforme, la chance de voir une impulsion de largeur w dépend de w/T. Les filtres d’entrée ajoutent leurs propres délais. Un compteur rapide peut traiter des événements hors cycle.

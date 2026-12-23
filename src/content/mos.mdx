@@ -1,0 +1,16 @@
+---
+id: "mos"
+module: 1
+title: "Transistors et commutation MOSFET"
+minutes: 30
+term: "MOSFET"
+def: "Transistor à effet de champ dont la tension grille-source commande un canal conducteur."
+lab: ["F","Place dans Falstad un MOSFET N avec sa source au retour et son drain relié à 5 V par 100 Ω.","Relie la grille à une entrée logique de 0 ou 5 V et bascule son état.","Observe la chute drain-source et le courant. Leur quotient en conduction estime la résistance du modèle, qui peut différer de 40 mΩ."]
+fault: ["La grille est positive mais la charge conduit peu.","Mesure virtuellement Vgs et non la grille seule. Vérifie que le canal est assez ouvert et la source au bon potentiel."]
+practice: ["Si le courant double à résistance identique, quel facteur appliquer aux pertes ?","La chute double et le courant aussi. Leur produit est multiplié par quatre."]
+quiz: ["Quelle grandeur pilote un MOSFET ?","La tension grille-source","La puissance nominale de la charge","Le courant continu dans l’isolant","Le champ dépend de la différence de potentiel entre grille et source."]
+---
+
+Un petit signal peut commander une charge plus puissante. Un transistor bipolaire se pilote notamment par son courant de base. Sur un MOSFET, la tension de grille par rapport à la source module un canal. La grille isolée se charge comme une petite capacité.
+
+Étudie un canal N pleinement passant. La chute drain-source est proche du courant multiplié par la résistance du canal. La puissance dissipée est cette chute multipliée encore par le courant. La tension de seuil décrit le début de conduction et ne garantit pas la résistance annoncée. Les pertes de commutation ne sont pas incluses.

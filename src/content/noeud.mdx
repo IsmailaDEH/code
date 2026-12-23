@@ -1,0 +1,16 @@
+---
+id: "noeud"
+module: 0
+title: "Lois des nœuds et des mailles"
+minutes: 25
+term: "Nœud"
+def: "Ensemble des points réunis par des fils idéaux, partageant le même potentiel."
+lab: ["F","Dessine deux rails reliés à une source de 6 V. Place 300 Ω entre les rails puis 200 Ω sur une seconde branche.","Lis 20 et 30 mA dans les branches puis 50 mA à la source, en valeur absolue.","Supprime la branche de 300 Ω dans la simulation. La tension sur l’autre reste à 6 V."]
+fault: ["Les deux branches affichent le même courant malgré des résistances différentes.","Vérifie les deux extrémités. Bout à bout, les résistances sont en série et le courant est commun."]
+practice: ["Une boucle de 9 V contient deux chutes dont l’une vaut 4 V. Quelle est l’autre ?","Sur un tour, 9 − 4 − U = 0. La seconde chute vaut 5 V."]
+quiz: ["Comment lire un départ B de −10 mA ?","10 mA entrent par B","La charge disparaît","La tension est nécessairement nulle","Le signe dépend du sens de référence choisi pour B."]
+---
+
+Deux voyants se partagent un câble d’arrivée. La charge ne s’empile pas à la bifurcation. La loi des nœuds de Kirchhoff impose que le courant entrant se répartisse dans les branches.
+
+Fixe d’abord un sens de référence à chaque flèche. Une différence négative signale un flux réel en sens inverse. La loi des mailles exprime, elle, le bilan de tension sur un tour fermé en régime continu. Deux résistances en parallèle ont les mêmes bornes, donc la même tension, même si leurs courants diffèrent.

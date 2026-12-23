@@ -1,0 +1,16 @@
+---
+id: "logique"
+module: 2
+title: "Du bit aux portes logiques"
+minutes: 20
+term: "Bit"
+def: "Information élémentaire à deux états, codés 0 et 1."
+lab: ["F","Ajoute deux entrées logiques, une porte AND et une sortie logique dans Falstad.","Relie une entrée par broche, puis la sortie de la porte à l’indicateur. Clique sur chaque entrée pour visiter les quatre cas.","Remplace AND par OR. Compare spécialement 01 et 10."]
+fault: ["Le voyant s’allume dès la première autorisation.","La porte est probablement OU. La ligne 01 distingue immédiatement les deux fonctions."]
+practice: ["Comment obtenir un signal d’inhibition si les deux conditions ne sont pas réunies ?","Inverse la sortie ET. La porte NAND donne 1 dans les trois cas autres que 11."]
+quiz: ["Quand ET produit-il 1 ?","Pour 11 seulement","Pour 10 et 01","Pour 00 seulement","Les deux conditions doivent être satisfaites ensemble."]
+---
+
+Un mécanisme ne doit partir que si deux autorisations sont présentes. On oublie les tensions exactes et on code chaque autorisation par un bit. Deux bits ont quatre combinaisons possibles.
+
+La porte ET exige deux vrais. OU accepte au moins un vrai. NON inverse le bit. Pour vérifier une expression, énumère 00, 01, 10 et 11 dans une table de vérité. Les portes combinatoires ne mémorisent rien. Leurs niveaux électriques valides dépendent de la famille de circuits.

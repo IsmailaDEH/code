@@ -1,0 +1,16 @@
+---
+id: "aop"
+module: 1
+title: "Amplificateur opérationnel et contre-réaction"
+minutes: 35
+term: "Contre-réaction"
+def: "Retour d’une partie de la sortie vers l’entrée pour réduire l’écart de commande."
+lab: ["F","Ajoute un AOP et règle sa sortie maximale à 10 V. Relie le + à une entrée de 1 V référencée à la masse.","Relie la sortie au − par 4 kΩ et le − à la masse par 1 kΩ.","Mesure 5 V environ puis passe l’entrée à 3 V. Observe le plateau proche du maximum."]
+fault: ["La sortie part immédiatement en butée.","Vérifie que le retour arrive bien au −. Un retour au + renforce l’écart au lieu de le réduire."]
+practice: ["À quelle entrée commence l’écrêtage pour un gain de cinq ?","10 V divisés par 5 donnent 2 V. Au-delà, la relation linéaire est perdue."]
+quiz: ["Quand peut-on supposer les entrées presque égales ?","En régime linéaire avec retour négatif stable","À chaque saturation","En boucle ouverte sans condition","Le gain élevé réduit l’écart seulement lorsque la boucle le corrige effectivement."]
+---
+
+Une sonde donne une petite tension qu’il faut agrandir sans la charger. L’amplificateur opérationnel, ou AOP, compare deux tensions et amplifie fortement leur différence. Une boucle de retour stabilise le gain.
+
+Injecte le signal sur l’entrée +. Un pont entre sortie et masse avec Rf en haut et Rg de 1 kΩ en bas renvoie une fraction vers l’entrée −. Tant que la sortie peut suivre, les deux entrées sont presque au même potentiel. Le modèle écrête ici à 10 V. En saturation, cette quasi-égalité n’est plus assurée.

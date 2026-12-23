@@ -1,0 +1,16 @@
+---
+id: "rc"
+module: 1
+title: "Charge d’un condensateur RC"
+minutes: 30
+term: "Constante de temps"
+def: "Temps caractéristique d’un système exponentiel du premier ordre."
+lab: ["F","Place une source de 5 V, un interrupteur, 1 kΩ et 10 µF en série.","Affiche la tension du condensateur. Ferme le contact après remise à zéro.","Mesure le passage à 3,16 V. Change la capacité à 20 µF et compare le temps de passage."]
+fault: ["La courbe démarre au-dessus de zéro.","La charge initiale a été conservée. Réinitialise la simulation avant de comparer deux essais."]
+practice: ["Quelle tension reste à gagner après cinq constantes de temps ?","5 × exp(−5) ≈ 0,034 V. On est à plus de 99 % du plateau."]
+quiz: ["Que fait une capacité doublée à résistance égale ?","Elle double le temps caractéristique","Elle double la tension finale","Elle divise le temps par deux","Il faut stocker deux fois plus de charge pour la même tension."]
+---
+
+Un condensateur se comporte comme un réservoir dont le niveau monte de plus en plus lentement. Dans un circuit RC, le courant initial charge rapidement les armatures puis diminue à mesure que la tension monte.
+
+Le courant vaut la différence entre 5 V et Uc divisée par R. Il vaut aussi C fois la pente de Uc. La solution exponentielle suppose un condensateur initialement déchargé et R = 1 kΩ. Après chaque intervalle RC, l’écart à 5 V est multiplié par environ 0,368.

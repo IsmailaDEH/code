@@ -1,0 +1,16 @@
+---
+id: "st"
+module: 4
+title: "Structured Text et bornes de consigne"
+minutes: 25
+term: "ST"
+def: "Structured Text, langage textuel structuré des automates."
+lab: ["O","Crée un programme ST avec Demande, Plafond et Sortie de type INT.","Saisis Sortie := MIN(Plafond, MAX(0, Demande)); puis compile pour la simulation.","Avec Plafond à 80, teste −10, 50 puis 120. Observe 0, 50 et 80 dans Sortie."]
+fault: ["La sortie ne varie pas malgré une demande changeante.","Vérifie si Plafond est resté initialisé à zéro. Compare chaque variable dans la surveillance."]
+practice: ["Comment imposer une limite basse de 15 avec un plafond de 90 ?","Utilise MIN(90, MAX(15, Demande)). Le test à 10 doit maintenant donner 15."]
+quiz: ["Quel opérateur affecte une valeur en ST ?",":=","=","<>","Le signe égal seul effectue une comparaison."]
+---
+
+Une consigne issue d’un calcul peut dépasser l’intervalle du variateur. On la ramène dans une plage définie avant de transmettre la commande.
+
+En ST, := affecte une valeur alors que = compare. Le maximum avec zéro supprime les ordres négatifs puis le minimum avec M impose le plafond. L’ordre ne pose pas de problème tant que M est positif ou nul. Distingue la demande brute de la sortie pour diagnostiquer une saturation.

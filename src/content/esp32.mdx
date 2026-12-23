@@ -1,0 +1,16 @@
+---
+id: "esp32"
+module: 2
+title: "Moduler une sortie de l’ESP32"
+minutes: 30
+term: "PWM"
+def: "Modulation de largeur d’impulsion qui règle la fraction de période passée à l’état haut."
+lab: ["W","Choisis une carte ESP32 classique et ajoute l’analyseur logique de Wokwi. Relie D0 à GPIO18 et les masses virtuelles.","Lance le programme puis arrête-le après quelques périodes. Le fichier de trace VCD de l’analyseur permet de mesurer les durées.","Inverse les deux attentes pour passer de 60 à 40 %. Compare avec la moyenne dans Flux."]
+fault: ["Un relevé instantané ne montre que 0 ou 3,3 V.","La PWM est binaire. Moyenne plusieurs cycles ou observe le rapport des durées."]
+practice: ["Pour 25 % à 3,3 V, quelle est la moyenne ?","Un quart de 3,3 V donne 0,825 V."]
+quiz: ["À période fixée, comment augmenter la valeur moyenne ?","Allonger le temps haut","Raccourcir le temps haut","Décaler le début de la période","Seule la fraction de temps haut modifie la moyenne à niveaux constants."]
+---
+
+Pour régler une luminosité on peut alterner rapidement deux niveaux plutôt que créer une tension intermédiaire. Un récepteur suffisamment lent réagit surtout à la moyenne.
+
+L’ESP32 travaille ici avec des niveaux logiques de 0 et 3,3 V. Le rapport cyclique D est exprimé en pourcentage. Il mesure le temps haut divisé par la période. La broche commute toujours entre les deux niveaux. La puissance résistive moyenne dépend du carré de la tension instantanée. En pratique un périphérique matériel stabilise la cadence.

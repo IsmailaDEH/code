@@ -1,0 +1,16 @@
+---
+id: "commande"
+module: 5
+title: "Fermer la boucle de position"
+minutes: 30
+term: "Asservissement"
+def: "Commande qui utilise un retour de mesure pour réduire l’écart à une cible."
+lab: ["B","Exécute le contrôleur d’erreur discrète et relève les quatre corrections à K égal à 0,5.","Relance avec 1,5. Compare les signes à chaque pas, même si le dernier écart est identique.","Passe à 2. Vérifie que l’amplitude reste constante dans ce modèle sans frottement."]
+fault: ["La valeur finale semble raisonnable mais le bras traverse sa cible à chaque pas.","Consulte toutes les positions. Un gain supérieur à un provoque ici une alternance que le quatrième pas masque."]
+practice: ["Que fait le modèle pour K égal à un ?","L’erreur restante est zéro dès le premier pas. Un vrai moteur a des limites de vitesse et de couple."]
+quiz: ["Pour K égal à 2,2, comment varie l’amplitude ?","Elle augmente de 20 % par pas","Elle diminue de 20 %","Elle est divisée par deux","Le facteur vaut −1,2. Sa valeur absolue dépasse un."]
+---
+
+Imagine un axe qui corrige à chaque pas une fraction de son erreur. Un faible gain donne de petites corrections. Un gain trop élevé peut inverser brutalement l’erreur et provoquer une oscillation.
+
+Si la correction vaut K fois l’erreur, il reste la fraction 1 − K. Quatre répétitions donnent la puissance quatre. Observe aussi les pas intermédiaires, une puissance paire peut cacher les changements de signe. La convergence de ce modèle sans inertie exige que la valeur absolue de 1 − K soit inférieure à un.

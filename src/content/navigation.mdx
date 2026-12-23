@@ -1,0 +1,16 @@
+---
+id: "navigation"
+module: 5
+title: "Roues différentielles et navigation"
+minutes: 35
+term: "Odométrie"
+def: "Estimation du déplacement en intégrant les mouvements mesurés des roues."
+lab: ["B","Dans Webots, utilise le contrôleur fourni pour prédire dix pas de trajectoire plane.","Donne des vitesses égales aux roues et observe que le cap ne change plus.","Oppose les vitesses. La position reste fixe tandis que le cap varie. Reviens ensuite à un arc gauche."]
+fault: ["Le robot calcule une trajectoire droite mais dérive dans la simulation physique.","Vérifie les rayons de roues, la conversion rad/s en vitesse linéaire et le glissement."]
+practice: ["Avec 20 cm/s à droite et −20 cm/s à gauche, quel mouvement obtient-on ?","La moyenne est nulle. L’écart de 40 cm/s sur 20 cm donne une rotation sur place à 2 rad/s."]
+quiz: ["Quel défaut s’accumule par intégration des roues seules ?","La dérive de pose","La focale","La tension de référence","Une petite erreur systématique de mesure se répète à chaque pas."]
+---
+
+Deux roues avancent à des vitesses différentes. La plus rapide parcourt le grand arc du virage. La moyenne donne la vitesse du centre et la différence divisée par la voie donne la rotation.
+
+On suppose que les roues roulent sans glisser. Pour suivre un chemin, estime la pose, choisis un point devant le robot puis corrige le cap. Une carte et des observations externes aident à limiter la dérive. Un obstacle invalide une trajectoire même si les consignes des roues sont correctes.

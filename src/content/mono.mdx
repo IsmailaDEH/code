@@ -1,0 +1,16 @@
+---
+id: "mono"
+module: 3
+title: "Monophasé et puissance active"
+minutes: 30
+term: "Valeur efficace"
+def: "Valeur continue qui produirait le même échauffement moyen dans une résistance."
+lab: ["F","Dans Falstad seulement, crée une source sinusoïdale de 10 V crête à 50 Hz et une résistance de 100 Ω.","Affiche tension et courant. Les crêtes coïncident et le courant atteint 0,1 A.","Divise chaque crête par √2. Retrouve 0,5 W moyens, puis utilise Flux pour le cas virtuel à 230 V."]
+fault: ["Le calcul donne deux fois la puissance attendue.","Tu as probablement multiplié les deux crêtes au lieu des deux valeurs efficaces."]
+practice: ["Quel courant pour 460 W sous 230 V avec un facteur de 0,5 ?","Divise 460 par 230 × 0,5. Le résultat est 4 A en simulation."]
+quiz: ["Quelle unité exprime la puissance active ?","Le watt","Le voltampère réactif","Le wattheure","Le wattheure mesure une énergie cumulée et le var la puissance réactive."]
+---
+
+Une tension alternative peut avoir une moyenne nulle et chauffer une résistance. C’est le produit instantané de la tension et du courant qu’il faut moyenner pour connaître l’énergie réellement transférée par seconde.
+
+Sur des sinusoïdes, ce produit moyen est le produit des valeurs efficaces multiplié par le cosinus du déphasage. Le produit seul donne la puissance apparente en VA. La partie réactive correspond aux échanges aller-retour avec les champs. Pour une charge déformante, le cosinus seul ne suffit plus.

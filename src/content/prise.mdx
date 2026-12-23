@@ -1,0 +1,16 @@
+---
+id: "prise"
+module: 6
+title: "Station 2 · Saisir, déposer et revenir"
+minutes: 35
+term: "Interverrouillage"
+def: "Condition logique qui interdit deux opérations incompatibles."
+lab: ["B","Exécute la séquence du contrôleur avec une course de 90° et une vitesse de 60°/s.","Relève les dates de fin de fermeture, de rotation, d’ouverture et de retour.","Dans Flux, active le défaut de pince, lance un cycle puis réarme après retrait du défaut. Vérifie que le redémarrage reste volontaire."]
+fault: ["Deux pièces arrivent au poste pendant le retour.","La commande du tapis a été libérée à la dépose. Attends la confirmation du retour au repos avant d’autoriser la suite."]
+practice: ["Quel temps pour une course de 120° à 60°/s avec les mêmes pauses ?","Deux trajets de 2 s et deux demi-secondes donnent 5 s."]
+quiz: ["Quand le prochain transfert est-il permis dans notre cellule ?","Après retour du bras","Dès que la pince se ferme","Pendant la rotation","Le retour fait encore partie du cycle réservé au bras."]
+---
+
+Pour déplacer une seule pièce sans collision, on impose l’exclusion entre transport et manipulation. Le bras ferme la pince, pivote, libère la pièce puis revient. Le tapis doit rester arrêté jusqu’au retour.
+
+Les deux trajets ont ici la même vitesse angulaire constante. La fermeture et l’ouverture prennent une demi-seconde chacune. Le modèle ignore accélération et charge. Dans la mini-usine, le temps de bras comprend ces quatre phases. Un défaut de pince interrompt le cycle et le compteur de cycles terminés ne doit pas avancer.

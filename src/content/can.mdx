@@ -1,0 +1,16 @@
+---
+id: "can"
+module: 2
+title: "Numériser une tension avec un CAN"
+minutes: 30
+term: "CAN"
+def: "Convertisseur analogique-numérique qui attribue un code discret à une mesure."
+lab: ["W","Crée un projet Arduino Uno. Ajoute un potentiomètre virtuel, VCC à 5V, GND à GND et SIG à A0.","Colle le programme puis démarre. Déplace la molette et lis le moniteur série.","Compare les deux butées et le milieu. Un écart d’un code près du milieu est normal."]
+fault: ["Toutes les mesures sont à 1023.","L’entrée est au maximum. Vérifie que le curseur SIG arrive à A0, et non le fil 5V."]
+practice: ["Avec huit bits sur 5 V, quelle est la largeur d’une case ?","5/256 donne environ 19,53 mV. Il y a 256 cases, numérotées de 0 à 255."]
+quiz: ["Quel est le dernier code sur dix bits ?","1023","1024","10","Le zéro occupe déjà une des 1 024 possibilités."]
+---
+
+Un thermomètre numérique range une infinité de tensions dans un nombre fini de cases. Avec n bits, on dispose de deux puissance n codes à partir de zéro.
+
+Le modèle découpe 0 à 5 V en intervalles égaux et conserve le numéro inférieur. À 5 V, il faut borner au dernier code représentable. La largeur d’une case est le pas de quantification. Le nombre de bits ne garantit ni la précision de la référence ni une cadence d’échantillonnage suffisante.

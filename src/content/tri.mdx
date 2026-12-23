@@ -1,0 +1,16 @@
+---
+id: "tri"
+module: 3
+title: "Triphasé équilibré et décalage de phase"
+minutes: 35
+term: "Triphasé"
+def: "Système de trois tensions sinusoïdales décalées d’un tiers de période en régime équilibré."
+lab: ["F","Uniquement dans le simulateur, crée trois sources sinusoïdales de 10 V crête à 50 Hz avec un retour commun.","Règle leurs phases à 0°, 120° et 240°. Observe les trois courbes, décalées d’environ 6,67 ms.","Place une sonde différentielle entre deux sorties. Compare la crête d’environ 17,3 V à la crête simple de 10 V."]
+fault: ["Le bilan est trop petit d’un facteur proche de 1,73.","Vérifie si tu as entré une tension simple dans la formule qui attend la tension entre phases."]
+practice: ["À 60 Hz, combien dure un décalage de 120° ?","Un tiers de 1/60 s, soit environ 5,56 ms."]
+quiz: ["Quelle hypothèse permet la formule de puissance utilisée ?","Trois charges équilibrées et sinusoïdales","Une phase absente","Un courant continu","La symétrie permet de déduire le total d’une seule phase."]
+---
+
+Trois tensions décalées de 120° permettent notamment de créer un champ tournant. En étoile équilibrée, leur somme instantanée est nulle. La différence de deux tensions simples représente une tension composée.
+
+Le facteur √3 vient de la géométrie des vecteurs séparés de 120°. Dans un réseau virtuel 230/400 V, on arrondit la tension simple à 230 V et on utilise 400 V entre phases. La puissance des trois branches équilibrées se calcule avec le courant de ligne et la tension composée. Ne multiplie pas une seconde fois par trois.

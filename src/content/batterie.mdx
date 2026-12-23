@@ -1,0 +1,16 @@
+---
+id: "batterie"
+module: 3
+title: "Stocker l’énergie et estimer l’autonomie"
+minutes: 25
+term: "Capacité en Ah"
+def: "Charge électrique mesurée en ampères-heures, à distinguer de l’énergie en wattheures."
+lab: ["W","Dans le simulateur Uno, lance le bilan d’énergie heure par heure.","Repère le premier instant où la réserve restante ne couvre plus une heure de consommation.","Simule 60 W au lieu de 30 W. Compare la durée calculée en tenant compte de la dernière fraction d’heure."]
+fault: ["Le modèle annonce dix heures pour une charge de 30 W sur 10 Ah.","Tu as comparé des unités incompatibles. Convertis d’abord les Ah en Wh à la tension nominale."]
+practice: ["Combien de Wh utiles avec 20 Ah dans notre modèle ?","20 × 12 × 0,8 donnent 192 Wh utilisables."]
+quiz: ["Que faut-il connaître en plus des Ah pour estimer les Wh ?","La tension nominale","La couleur de la gaine","La fréquence secteur","Un volt multiplié par un ampère-heure donne un wattheure."]
+---
+
+Deux batteries de 10 Ah peuvent alimenter la même charge pendant des durées différentes. La tension nominale transforme la quantité de charge disponible en une estimation d’énergie.
+
+Le modèle virtuel fixe 12 V et suppose que 80 % des Wh nominaux parviennent à la charge. Ce coefficient est une hypothèse globale, pas une règle de décharge. La tension réelle, la température et le vieillissement changent le résultat. Un système de gestion, le BMS, surveille notamment les cellules. Aucune manipulation de batterie réelle.

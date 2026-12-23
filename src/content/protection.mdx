@@ -1,0 +1,16 @@
+---
+id: "protection"
+module: 3
+title: "Différentiel, surcharge et court-circuit"
+minutes: 30
+term: "Courant différentiel"
+def: "Déséquilibre des courants dans les conducteurs actifs surveillés."
+lab: ["W","Exécute sur Uno virtuel les deux paires de mesures synthétiques fournies. Aucun montage externe.","Compare le cas équilibré à fort courant et le cas déséquilibré à plus faible courant.","Fais varier la seconde valeur de retour et observe le seuil fictif. N’utilise ce code dans aucune protection réelle."]
+fault: ["Le modèle différentiel ne signale rien pour deux courants égaux très élevés.","L’écart est nul. C’est la fonction surintensité qui manque dans ce modèle."]
+practice: ["Un aller de 850 mA et un retour de 840 mA permettent-ils de conclure à la sécurité ?","L’écart vaut 10 mA. Il ne prouve en rien l’absence de danger ni la conformité du circuit."]
+quiz: ["Que compare le dispositif différentiel ?","Les courants aller et retour","La température extérieure","La fréquence et la tension","Une différence peut indiquer un chemin de retour non prévu."]
+---
+
+Un courant excessif qui revient entièrement et un courant qui s’échappe par un autre chemin sont deux défauts distincts. Un dispositif différentiel compare les courants. Une protection contre les surintensités traite surcharge et court-circuit.
+
+Le modèle compare deux amplitudes orientées aller et retour en phase. Un différentiel réel mesure la somme instantanée signée. Le seuil pédagogique ne prédit ni temps de coupure ni sécurité. La terre, les liaisons de protection et la coordination relèvent d’une étude professionnelle. Aucun essai physique, même bref.

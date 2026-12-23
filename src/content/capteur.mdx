@@ -1,0 +1,16 @@
+---
+id: "capteur"
+module: 2
+title: "Étalonner un capteur analogique"
+minutes: 25
+term: "Étalonnage"
+def: "Établissement de la relation entre indication et valeurs de référence."
+lab: ["W","Dans un projet Uno, copie le programme qui simule les mesures de trois étalons.","Lis les trois températures au moniteur et repère le point central.","Modifie la lecture centrale à 2,7 V. Compare le résultat à la référence de 50 °C."]
+fault: ["Une erreur constante apparaît sur tous les points.","Cherche un décalage de zéro. Une pente fausse produirait un écart croissant."]
+practice: ["À quelle tension correspondent 75 °C sur 100 °C ?","0,5 + 4 × 0,75 = 3,5 V."]
+quiz: ["Pourquoi conserver un point de contrôle intermédiaire ?","Pour détecter un écart à la droite","Pour augmenter le nombre de bits","Pour annuler tout bruit","Deux points suffisent toujours à tracer une droite sans prouver la linéarité."]
+---
+
+Une sonde n’affiche pas forcément zéro volt à zéro degré. Deux références suffisent pour établir une relation affine si le capteur est linéaire.
+
+Notre sonde fictive fournit 0,5 V à zéro degré et 4,5 V en haut de plage. Retire le décalage puis divise par l’excursion de 4 V. Multiplie cette fraction par l’étendue E. Un troisième point permet de rechercher un défaut de linéarité. Un signal hors plage exige un diagnostic avant toute extrapolation.

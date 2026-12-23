@@ -1,0 +1,16 @@
+---
+id: "pont"
+module: 1
+title: "Partager une tension avec deux résistances"
+minutes: 25
+term: "Pont diviseur"
+def: "Deux résistances en série dont on prélève la tension au point commun."
+lab: ["F","Trace une chaîne de 3 kΩ puis 2 kΩ sous 5 V.","Observe la tension du milieu par rapport au retour côté 2 kΩ.","Place encore 2 kΩ en parallèle avec la résistance du bas. L’équivalent tombe à 1 kΩ et la sortie à 1,25 V."]
+fault: ["La sortie s’effondre quand un récepteur est ajouté.","Le récepteur prélève du courant. Recalcule la résistance parallèle ou étudie un suiveur de tension."]
+practice: ["Que valent 6 kΩ en haut et 4 kΩ en bas sous 5 V ?","Le rapport reste 4/10, soit 2 V. Le courant de repos est divisé par deux."]
+quiz: ["Comment augmenter la sortie à vide, Rh fixée ?","Augmenter Rb","Réduire Rb","Court-circuiter Rb","Une part plus grande de la résistance totale se situe alors en bas."]
+---
+
+Un capteur délivre 5 V et on aimerait observer une fraction de ce signal. Comme deux pentes successives, deux résistances se répartissent la chute de tension en proportion de leurs valeurs.
+
+Ici, le courant traverse Rh puis Rb. Sa valeur est la tension totale divisée par leur somme. La sortie aux bornes de Rb vaut ce courant multiplié par Rb. Ce calcul suppose une lecture à vide. Brancher une charge en sortie revient à ajouter un chemin en parallèle avec Rb, ce qui abaisse la tension.

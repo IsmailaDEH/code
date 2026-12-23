@@ -1,0 +1,16 @@
+---
+id: "pcb"
+module: 2
+title: "Du schéma au circuit imprimé dans KiCad"
+minutes: 40
+term: "PCB"
+def: "Support isolant portant les pistes de cuivre et les empreintes des composants."
+lab: ["K","Crée un projet local. Dans l’éditeur de schéma, relie deux connecteurs à deux broches par une résistance et un retour commun. Annote et attribue des empreintes.","Mets à jour le PCB depuis le schéma, place les empreintes et trace un contour fermé sur Edge.Cuts.","Route sur F.Cu, inspecte largeur et longueur d’une piste. Compare au calcul puis lance le contrôle des règles de conception."]
+fault: ["Des lignes fines relient encore les pastilles après routage.","Le chevelu indique des connexions inachevées. Regarde les extrémités et la couche sélectionnée, puis relance le contrôle."]
+practice: ["Que change le doublement de la largeur à longueur fixe ?","La section double. La résistance et la chute de tension à courant fixé sont divisées par deux."]
+quiz: ["Que définit une empreinte ?","La géométrie des pastilles","Le programme du processeur","La valeur d’une tension","Le symbole porte la logique des connexions, l’empreinte leur implantation physique."]
+---
+
+Un schéma fixe les connexions. Le circuit imprimé impose leur géométrie. Un fil idéal devient une piste de longueur finie, avec une résistance et une capacité parasite.
+
+Dans une piste uniforme, la résistance augmente avec la longueur et baisse avec la section. Ici le cuivre a une épaisseur e de 35 µm et une résistivité approximative de 0,0175 Ω·mm²/m à température ambiante. Cette estimation ne donne pas un courant admissible. Le chemin de retour est aussi important que l’aller.

@@ -1,0 +1,16 @@
+---
+id: "diode"
+module: 1
+title: "Diode et limitation du courant d’une LED"
+minutes: 25
+term: "Polarisation directe"
+def: "Sens de tension qui favorise le passage du courant de l’anode vers la cathode."
+lab: ["F","Place une LED rouge en série avec 300 Ω sous une source virtuelle de 5 V, anode vers le positif.","Lis la tension réelle du modèle de LED et reporte-la comme seuil dans Flux.","Inverse uniquement la LED simulée puis reviens au sens direct. Compare les courants."]
+fault: ["La LED reste noire malgré la source.","Repère la barre de cathode et vérifie aussi que la source dépasse la chute directe du modèle."]
+practice: ["Pour 3,3 V et une chute de 2,1 V, quelle résistance donnerait 4 mA ?","La résistance doit absorber 1,2 V. En divisant par 0,004 A, on trouve 300 Ω."]
+quiz: ["Pourquoi conserver la résistance ?","Pour limiter le courant","Pour imposer une fréquence","Pour rendre la LED bidirectionnelle","Une faible hausse de tension peut provoquer une forte hausse du courant réel."]
+---
+
+Une LED transforme une partie de l’énergie électrique en lumière. Son courant varie très vite avec la tension. Une résistance en série absorbe l’excès de tension et limite le courant.
+
+Dans le modèle à seuil, la diode bloque avant Vf puis conserve une chute approximativement constante. On retire donc Vf avant d’appliquer la loi d’Ohm aux 300 Ω. Une diode réelle a une courbe progressive qui dépend du courant et de la température. La barre du symbole marque la cathode.

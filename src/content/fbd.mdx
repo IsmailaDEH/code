@@ -1,0 +1,16 @@
+---
+id: "fbd"
+module: 4
+title: "FBD et temporisation à l’enclenchement"
+minutes: 30
+term: "FBD"
+def: "Langage graphique qui relie des blocs de fonctions par des signaux typés."
+lab: ["O","Dans un programme FBD, crée Presence et Valide en BOOL puis une instance Attente de TON.","Relie Presence à IN, T#500ms à PT et Q à Valide.","Observe ET avec une présence maintenue une seconde. Force ensuite une coupure et vérifie la remise à zéro."]
+fault: ["Le bloc n’atteint jamais son délai.","IN est peut-être réinitialisé à chaque cycle. Suis son historique et l’instance qui stocke ET."]
+practice: ["Une présence de 300 ms, une coupure puis 250 ms suffisent-elles pour PT de 500 ms ?","Non. Le TON repart de zéro après la coupure. La durée continue actuelle est de 250 ms."]
+quiz: ["Quel paramètre fixe le temps à attendre ?","PT","ET","Q","PT est la consigne de temps. ET est la durée déjà mesurée."]
+---
+
+Pour ignorer un bref reflet devant une cellule, exige une présence continue avant de déclarer une pièce. Un temporisateur TON mémorise le temps écoulé.
+
+Le bloc reçoit IN, un booléen, et PT, la durée attendue. ET indique le temps accumulé et Q passe à vrai au terme du délai. Si IN retombe, un TON non rémanent remet le temps et la sortie à zéro. Le curseur mesure une présence encore active.

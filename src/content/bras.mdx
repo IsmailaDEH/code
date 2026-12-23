@@ -1,0 +1,16 @@
+---
+id: "bras"
+module: 5
+title: "Cinématique directe d’un bras à deux axes"
+minutes: 35
+term: "Cinématique directe"
+def: "Calcul de la position de l’outil à partir des coordonnées des articulations."
+lab: ["B","Utilise le contrôleur Python fourni. Observe dans la console la position de la pince pour les trois angles du coude.","Compare la deuxième pose au schéma de Flux. Avec l’épaule à zéro, le coude est sur l’axe x.","Ajoute 30° à l’épaule et garde le coude à 60°. La seconde barre devient verticale."]
+fault: ["La seconde barre ne tourne pas avec l’épaule.","Tu as utilisé β comme angle absolu. Ajoute α avant de projeter."]
+practice: ["Une cible à 35 cm de l’origine est-elle atteignable ?","Non. Même alignés, les segments ne couvrent que 30 cm."]
+quiz: ["Pour α = 30° et β = 60°, quelle est l’orientation absolue du second bras ?","90°","60°","30°","Le repère du coude a déjà subi la rotation de l’épaule."]
+---
+
+Dessine deux flèches bout à bout. La première mesure 20 cm et la seconde 10 cm. Le coude tourne par rapport au premier segment. Son orientation absolue est donc la somme des deux angles.
+
+Projette séparément chaque flèche sur x avec le cosinus et sur y avec le sinus puis additionne les projections. Les curseurs sont en degrés, les fonctions informatiques utilisent généralement des radians. Le problème inverse recherche les angles correspondant à une cible. Sans limites articulaires, la distance à la base doit rester entre 10 et 30 cm.

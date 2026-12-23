@@ -1,0 +1,16 @@
+---
+id: "arret"
+module: 4
+title: "Sécurité machine et arrêt contrôlé"
+minutes: 35
+term: "Réarmement"
+def: "Action volontaire qui permet un nouveau départ sans provoquer elle-même le mouvement."
+lab: ["W","Simule dans Wokwi les événements arrêt, disparition du défaut, réarmement et marche.","Vérifie que la commande reste à zéro jusqu’à une nouvelle marche valide.","Inverse les deux dernières demandes. Vérifie qu’une marche pendant le verrouillage est perdue et non mise en attente."]
+fault: ["Le mouvement reprend dès que le défaut disparaît.","La commande a mémorisé une ancienne demande. Dans le modèle, efface-la à l’arrêt et exige deux actions distinctes."]
+practice: ["Doubler la vitesse double-t-il la distance totale ?","Le terme de retard double mais la partie freinage quadruple. La distance totale croît donc davantage dans ce modèle."]
+quiz: ["Que doit faire le réarmement seul ?","Autoriser un futur départ","Démarrer le convoyeur","Ignorer le défaut actif","Un ordre de départ distinct évite une reprise inattendue."]
+---
+
+Une commande d’arrêt ne fige pas instantanément un axe. Durant le délai de détection et de traitement il se déplace encore, puis il freine. L’énergie résiduelle peut persister après l’arrêt visible.
+
+Additionne la distance à vitesse constante et la distance de freinage pour une décélération supposée constante de 2 m/s². C’est un exercice de cinématique, jamais une distance de protection. Une fonction de sécurité demande analyse de risques, architecture adaptée et validation professionnelle. Distingue suppression du défaut, réarmement et ordre de départ.

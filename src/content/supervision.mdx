@@ -1,0 +1,16 @@
+---
+id: "supervision"
+module: 4
+title: "Superviser et historiser les mesures"
+minutes: 25
+term: "SCADA"
+def: "Système de supervision qui acquiert, affiche et historise les données d’un procédé."
+lab: ["W","Lance la génération accélérée de relevés horodatés. Les secondes du programme sont fictives.","Repère le trou de transmission après le deuxième point.","Compare les estampilles et déduis combien de relevés sont absents à la période de cinq secondes."]
+fault: ["La courbe est parfaitement plate depuis dix minutes.","Compare l’heure de la dernière donnée valide à l’heure courante avant de conclure à la stabilité."]
+practice: ["Quatre capteurs lus toutes les 2 s produisent combien de valeurs en 5 min ?","300/2 donne 150 relevés par voie, donc 600 valeurs."]
+quiz: ["Que signifie acquitter une alarme ?","Confirmer sa prise en compte","Supprimer le défaut physique","Relancer automatiquement le moteur","La condition d’alarme peut rester active après lecture."]
+---
+
+Un opérateur veut distinguer une machine arrêtée d’une liaison interrompue. Afficher la dernière valeur ne suffit pas. Il faut conserver l’heure de collecte, l’unité et un indicateur de validité.
+
+Une tendance relie des échantillons successifs. On compte ici les points strictement après le début et jusqu’à la fin incluse. Une alarme signale une condition nécessitant une réponse. L’acquitter confirme sa lecture sans effacer sa cause. La supervision ne remplace jamais une protection autonome.

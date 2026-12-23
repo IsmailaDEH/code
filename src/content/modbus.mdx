@@ -1,0 +1,16 @@
+---
+id: "modbus"
+module: 4
+title: "Lire des registres Modbus"
+minutes: 30
+term: "Registre Modbus"
+def: "Emplacement de 16 bits dont le sens et l’échelle dépendent de la table du constructeur."
+lab: ["W","Dans le calculateur Uno, utilise les deux registres fictifs 1 et 42 sans communication réseau.","Compare le décodage normal à l’ordre inversé. Vérifie que le décalage se fait sur 32 bits.","Change le mot haut en zéro et conserve le mot bas. Le résultat doit être 42."]
+fault: ["Les petites valeurs deviennent des multiples de 65 536.","Les mots de poids fort et faible sont probablement inversés. Vérifie la table avant d’appliquer un facteur arbitraire."]
+practice: ["Comment représenter 65 535 sur deux mots ?","Le poids fort vaut zéro et le poids faible 65 535, dernière valeur avant retenue."]
+quiz: ["Combien de bits contient un registre ?","16","8","32","Deux registres sont nécessaires ici pour reconstituer les 32 bits."]
+---
+
+La supervision lit souvent des rangées de mots de seize bits. Deux registres peuvent coder un compteur de trente-deux bits. Comme dans une écriture décimale, le poids de chaque position est essentiel.
+
+Ici, le premier mot est le poids fort d’un entier non signé. Le décaler de seize bits revient à le multiplier par 65 536. L’ordre des mots, le type signé ou flottant et le facteur d’échelle doivent être documentés. Le code fonction 03 lit des registres de maintien. Les adresses de trame commencent à zéro, contrairement à certaines notices.

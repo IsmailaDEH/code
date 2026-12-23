@@ -1,0 +1,16 @@
+---
+id: "alim"
+module: 1
+title: "Redresser et lisser une alimentation"
+minutes: 30
+term: "Ondulation"
+def: "Variation périodique résiduelle autour de la tension continue de sortie."
+lab: ["F","Ouvre l’exemple de pont redresseur de Falstad et règle l’entrée virtuelle à 9 V crête, 50 Hz.","Place 1 000 µF en parallèle avec une charge de 75 Ω. Observe la tension après stabilisation.","Mesure l’intervalle entre deux sommets puis double C. Compare l’ondulation, le courant de la résistance variant légèrement."]
+fault: ["Les crêtes sont espacées de 20 ms.","Une seule alternance passe. Vérifie l’orientation des quatre diodes du pont virtuel."]
+practice: ["Quel réservoir idéal pour 50 mA et 0,25 V à 100 Hz ?","C = 0,05/(100 × 0,25) = 0,002 F, soit 2 000 µF."]
+quiz: ["Quand le réservoir fournit-il l’essentiel du courant ?","Entre les recharges","Uniquement aux crêtes","Quand la charge est absente","Le pont bloque lorsque la source redressée n’atteint plus la tension du condensateur."]
+---
+
+Un pont de diodes transforme les deux alternances en impulsions de même signe. Entre deux crêtes, un condensateur réservoir fournit la charge au récepteur. Un régulateur peut ensuite réduire les fluctuations si la tension reste suffisante.
+
+Un sinus de 50 Hz redressé double alternance donne 100 crêtes par seconde. Entre deux recharges séparées approximativement de 10 ms, une charge à courant constant prélève I fois la durée. La chute vaut cette charge divisée par C. L’approximation ignore le temps de recharge et devient médiocre si l’ondulation est grande.

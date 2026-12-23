@@ -1,0 +1,16 @@
+---
+id: "bus"
+module: 2
+title: "Communiquer par I²C, SPI et UART"
+minutes: 30
+term: "Bus"
+def: "Ensemble de lignes et de règles servant à échanger des données entre composants."
+lab: ["W","Dans un projet Uno, ajoute un LCD1602 en mode I²C à l’adresse 0x27. Relie SDA à A4, SCL à A5, VCC à 5V et GND à GND.","Lance le code et observe le statut de fin de transmission. Zéro indique une transmission acceptée.","Essaye 0x26. L’absence d’acquittement de l’adresse doit être signalée."]
+fault: ["Le périphérique reste muet à la bonne vitesse.","Vérifie l’adresse sur sept bits et les deux lignes. Une adresse décalée d’un bit vise un autre destinataire."]
+practice: ["Une écriture de sept octets utiles à 400 kHz prend au minimum combien de temps de bits ?","Huit groupes de neuf donnent 72 périodes de 2,5 µs, soit 180 µs."]
+quiz: ["À quoi sert le neuvième coup d’horloge ?","À l’acquittement","À doubler la vitesse","À fournir le bit de poids fort","Le destinataire indique sur SDA si l’octet a été reçu."]
+---
+
+Un processeur doit distinguer plusieurs périphériques. I²C partage une horloge SCL et une ligne de données SDA entre des adresses. SPI sépare généralement émission et réception avec une sélection par périphérique. UART utilise une vitesse convenue sans horloge partagée.
+
+Dans une écriture I²C simple, le premier octet contient adresse sur sept bits et direction. Chaque groupe de huit bits est suivi d’un neuvième coup pour l’acquittement. Le calcul ignore démarrage, arrêt, étirement de l’horloge et pauses du logiciel.

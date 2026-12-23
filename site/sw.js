@@ -1,0 +1,29 @@
+const version="flux-84f13d7916a6"
+const files=["/","/app.webmanifest","/bras.webp","/flux-192.png","/flux-512.png","/flux.svg","/index.html","/ligne.webp","/modules.webp","/_astro/App.CGaKv5TM.js","/_astro/KaTeX_AMS-Regular.BQhdFMY1.woff2","/_astro/KaTeX_AMS-Regular.DMm9YOAa.woff","/_astro/KaTeX_AMS-Regular.DRggAlZN.ttf","/_astro/KaTeX_Caligraphic-Bold.ATXxdsX0.ttf","/_astro/KaTeX_Caligraphic-Bold.BEiXGLvX.woff","/_astro/KaTeX_Caligraphic-Bold.Dq_IR9rO.woff2","/_astro/KaTeX_Caligraphic-Regular.CTRA-rTL.woff","/_astro/KaTeX_Caligraphic-Regular.Di6jR-x-.woff2","/_astro/KaTeX_Caligraphic-Regular.wX97UBjC.ttf","/_astro/KaTeX_Fraktur-Bold.BdnERNNW.ttf","/_astro/KaTeX_Fraktur-Bold.BsDP51OF.woff","/_astro/KaTeX_Fraktur-Bold.CL6g_b3V.woff2","/_astro/KaTeX_Fraktur-Regular.CB_wures.ttf","/_astro/KaTeX_Fraktur-Regular.CTYiF6lA.woff2","/_astro/KaTeX_Fraktur-Regular.Dxdc4cR9.woff","/_astro/KaTeX_Main-Bold.Cx986IdX.woff2","/_astro/KaTeX_Main-Bold.Jm3AIy58.woff","/_astro/KaTeX_Main-Bold.waoOVXN0.ttf","/_astro/KaTeX_Main-BoldItalic.DxDJ3AOS.woff2","/_astro/KaTeX_Main-BoldItalic.DzxPMmG6.ttf","/_astro/KaTeX_Main-BoldItalic.SpSLRI95.woff","/_astro/KaTeX_Main-Italic.3WenGoN9.ttf","/_astro/KaTeX_Main-Italic.BMLOBm91.woff","/_astro/KaTeX_Main-Italic.NWA7e6Wa.woff2","/_astro/KaTeX_Main-Regular.B22Nviop.woff2","/_astro/KaTeX_Main-Regular.Dr94JaBh.woff","/_astro/KaTeX_Main-Regular.ypZvNtVU.ttf","/_astro/KaTeX_Math-BoldItalic.B3XSjfu4.ttf","/_astro/KaTeX_Math-BoldItalic.CZnvNsCZ.woff2","/_astro/KaTeX_Math-BoldItalic.iY-2wyZ7.woff","/_astro/KaTeX_Math-Italic.DA0__PXp.woff","/_astro/KaTeX_Math-Italic.flOr_0UB.ttf","/_astro/KaTeX_Math-Italic.t53AETM-.woff2","/_astro/KaTeX_SansSerif-Bold.CFMepnvq.ttf","/_astro/KaTeX_SansSerif-Bold.D1sUS0GD.woff2","/_astro/KaTeX_SansSerif-Bold.DbIhKOiC.woff","/_astro/KaTeX_SansSerif-Italic.C3H0VqGB.woff2","/_astro/KaTeX_SansSerif-Italic.DN2j7dab.woff","/_astro/KaTeX_SansSerif-Italic.YYjJ1zSn.ttf","/_astro/KaTeX_SansSerif-Regular.BNo7hRIc.ttf","/_astro/KaTeX_SansSerif-Regular.CS6fqUqJ.woff","/_astro/KaTeX_SansSerif-Regular.DDBCnlJ7.woff2","/_astro/KaTeX_Script-Regular.C5JkGWo-.ttf","/_astro/KaTeX_Script-Regular.D3wIWfF6.woff2","/_astro/KaTeX_Script-Regular.D5yQViql.woff","/_astro/KaTeX_Size1-Regular.C195tn64.woff","/_astro/KaTeX_Size1-Regular.Dbsnue_I.ttf","/_astro/KaTeX_Size1-Regular.mCD8mA8B.woff2","/_astro/KaTeX_Size2-Regular.B7gKUWhC.ttf","/_astro/KaTeX_Size2-Regular.Dy4dx90m.woff2","/_astro/KaTeX_Size2-Regular.oD1tc_U0.woff","/_astro/KaTeX_Size3-Regular.CTq5MqoE.woff","/_astro/KaTeX_Size3-Regular.DgpXs0kz.ttf","/_astro/KaTeX_Size4-Regular.BF-4gkZK.woff","/_astro/KaTeX_Size4-Regular.DWFBv043.ttf","/_astro/KaTeX_Size4-Regular.Dl5lxZxV.woff2","/_astro/KaTeX_Typewriter-Regular.C0xS9mPB.woff","/_astro/KaTeX_Typewriter-Regular.CO6r4hn1.woff2","/_astro/KaTeX_Typewriter-Regular.D3Ib7_Hf.ttf","/_astro/client.C5RI7xnT.js","/_astro/index.DLkBFFtG.js","/_astro/index._rFsB1l2.css","/_astro/inter-cyrillic-ext-wght-normal.msQlbvh4.woff2","/_astro/inter-cyrillic-wght-normal.2agz58b6.woff2","/_astro/inter-greek-ext-wght-normal.B3KD7d9_.woff2","/_astro/inter-greek-wght-normal.Cya7PFu9.woff2","/_astro/inter-latin-ext-wght-normal.D1UEuuI2.woff2","/_astro/inter-latin-wght-normal.B-_oQOMI.woff2","/_astro/inter-vietnamese-wght-normal.DhWuCktV.woff2","/_astro/manrope-cyrillic-wght-normal.DfGDO6bq.woff2","/_astro/manrope-greek-wght-normal.DYTlBpHj.woff2","/_astro/manrope-latin-ext-wght-normal.C-cYlMBm.woff2","/_astro/manrope-latin-wght-normal.B6Sd7_ZV.woff2","/_astro/manrope-vietnamese-wght-normal.CYN2vEce.woff2","/fiches/action.pdf","/fiches/air.pdf","/fiches/alim.pdf","/fiches/aop.pdf","/fiches/api.pdf","/fiches/arduino.pdf","/fiches/arret.pdf","/fiches/batterie.pdf","/fiches/bobine.pdf","/fiches/bras.pdf","/fiches/buck.pdf","/fiches/bus.pdf","/fiches/can.pdf","/fiches/capteur.pdf","/fiches/charge.pdf","/fiches/cna.pdf","/fiches/commande.pdf","/fiches/detection.pdf","/fiches/diode.pdf","/fiches/esp32.pdf","/fiches/fbd.pdf","/fiches/filtre.pdf","/fiches/flux.pdf","/fiches/grafcet.pdf","/fiches/ladder.pdf","/fiches/logique.pdf","/fiches/mesure.pdf","/fiches/modbus.pdf","/fiches/mono.pdf","/fiches/mos.pdf","/fiches/moteur.pdf","/fiches/navigation.pdf","/fiches/noeud.pdf","/fiches/ohm.pdf","/fiches/pcb.pdf","/fiches/pid.pdf","/fiches/pont.pdf","/fiches/prise.pdf","/fiches/protection.pdf","/fiches/rc.pdf","/fiches/reseau.pdf","/fiches/ros.pdf","/fiches/securite.pdf","/fiches/servo.pdf","/fiches/sfc.pdf","/fiches/solaire.pdf","/fiches/st.pdf","/fiches/supervision.pdf","/fiches/tapis.pdf","/fiches/transfo.pdf","/fiches/tri.pdf","/fiches/usine.pdf","/fiches/vision.pdf"]
+self.addEventListener("install",e=>e.waitUntil((async()=>{
+ const cache=await caches.open(version)
+ for(let i=0;i<files.length;i+=16)await cache.addAll(files.slice(i,i+16).map(path=>new Request(path,{cache:"reload"})))
+ await self.skipWaiting()
+})()))
+self.addEventListener("activate",e=>e.waitUntil((async()=>{
+ await Promise.all((await caches.keys()).filter(k=>k.startsWith('flux-')&&k!==version).map(k=>caches.delete(k)))
+ await self.clients.claim()
+})()))
+self.addEventListener("fetch",e=>{
+ const req=e.request
+ const url=new URL(req.url)
+ if(req.method!=="GET"||url.origin!==self.location.origin||!files.includes(url.pathname))return
+ e.respondWith((async()=>{
+ const cache=await caches.open(version)
+ const item=await cache.match(url.pathname)
+ if(!item)return fetch(req)
+ const range=req.headers.get("Range")?.match(/^bytes=(\d+)-(\d*)$/)
+ if(range&&url.pathname.endsWith(".pdf")){
+ const bytes=await item.arrayBuffer()
+ const start=+range[1], end=range[2]?Math.min(+range[2],bytes.byteLength-1):bytes.byteLength-1
+ if(start>end)return new Response(null,{status:416})
+ return new Response(bytes.slice(start,end+1),{status:206,headers:{"Content-Type":"application/pdf","Content-Range":"bytes "+start+"-"+end+"/"+bytes.byteLength,"Content-Length":String(end-start+1)}})
+ }
+ return item
+ })())
+})

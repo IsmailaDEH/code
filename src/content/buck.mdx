@@ -1,0 +1,16 @@
+---
+id: "buck"
+module: 3
+title: "Convertir la puissance par découpage"
+minutes: 35
+term: "Hacheur abaisseur"
+def: "Convertisseur continu-continu qui réduit une tension par commutation et filtrage."
+lab: ["F","Ouvre dans Falstad un exemple de convertisseur abaisseur, souvent nommé Buck Converter.","Affiche le nœud de commutation, le courant dans L et la tension sur C.","Après stabilisation, compare la moyenne de sortie au produit du rapport cyclique par l’entrée. Vérifie que le courant ne reste pas à zéro entre deux impulsions."]
+fault: ["La tension de sortie virtuelle est inférieure à la prédiction.","Examine la chute de la diode et les résistances parasites. Le calcul suppose des composants idéaux."]
+practice: ["Quel rapport idéal faut-il pour passer de 20 à 8 V ?","Le rapport vaut 8/20 = 0,4 donc 40 %."]
+quiz: ["Quel élément freine directement les variations du courant ?","La bobine","L’interrupteur ouvert seul","Le voltmètre","Une tension finie impose une vitesse de variation limitée dans L."]
+---
+
+Un régulateur linéaire dissipe la tension excédentaire en chaleur. Dans un abaisseur à découpage, un interrupteur alterne entre conduction et blocage. Une bobine lisse le courant et un condensateur lisse la tension.
+
+En régime périodique avec courant continu dans la bobine, sa tension moyenne vaut zéro. L’équilibre des deux intervalles donne la moyenne pondérée de la source. Une diode de roue libre ou un second transistor assure le chemin de courant pendant le blocage. Un onduleur combine des commutations pour produire de l’alternatif.

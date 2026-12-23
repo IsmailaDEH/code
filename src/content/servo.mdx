@@ -1,0 +1,16 @@
+---
+id: "servo"
+module: 5
+title: "Comprendre un servomoteur"
+minutes: 25
+term: "Servomoteur"
+def: "Ensemble motorisé asservi qui compare la position mesurée à une position demandée."
+lab: ["W","Dans Wokwi Uno, ajoute un servo virtuel et relie PWM à 9, V+ à 5V et GND à GND.","Lance le programme et observe le passage entre les deux extrémités et le centre.","Modifie l’impulsion centrale à 1 250 µs. Compare le sens du mouvement, l’étalonnage du composant pouvant différer de notre loi."]
+fault: ["Tous les angles ont un décalage identique.","Vérifie la largeur minimale et la référence mécanique de zéro avant de changer le gain."]
+practice: ["À 1 000 µs de minimum, quelle largeur commande 135° ?","135/180 vaut trois quarts. Ajoute 750 µs pour obtenir 1 750 µs."]
+quiz: ["Quelle grandeur porte la consigne dans ce modèle ?","La largeur de l’impulsion","Le nombre de fils","La tension moyenne uniquement","Le décodeur interne mesure la durée de l’état haut."]
+---
+
+Pour orienter une caméra, on préfère demander un angle plutôt que fixer la puissance pendant une durée incertaine. Dans un servo de modélisme, un capteur interne et une petite boucle commandent le moteur.
+
+Notre convention répartit 180° sur une plage d’impulsions large de 1 000 µs, répétées environ toutes les 20 ms. La largeur minimale déplace le zéro. L’angle est codé par une durée, à distinguer d’un rapport cyclique de puissance. Les butées réelles dépendent du modèle.

@@ -1,0 +1,16 @@
+---
+id: "cna"
+module: 2
+title: "Reconstituer un signal avec un CNA"
+minutes: 25
+term: "CNA"
+def: "Convertisseur numérique-analogique qui transforme un code en grandeur physique."
+lab: ["W","Crée un projet Uno. Le programme calcule la tension idéale sans prétendre fournir une sortie analogique matérielle.","Copie le calcul et lance le moniteur série. Repère les trois niveaux affichés.","Change la référence de 4 à 5 V et compare les écarts."]
+fault: ["La pleine échelle ne donne jamais exactement 4 V.","Le dernier code est 255, pas 256. L’écart d’un pas est inhérent au modèle choisi."]
+practice: ["Que donne le code 64 sous une référence de 4 V ?","64/256 vaut un quart, donc 1 V."]
+quiz: ["Quel bit contribue pour la moitié de la référence ?","Celui de poids 128","Celui de poids 1","Celui de poids 64","128 représente la moitié des 256 intervalles."]
+---
+
+Pour générer un son, on envoie des échantillons successifs à un convertisseur. Pendant un intervalle, celui-ci maintient une tension. L’onde en escalier peut ensuite être lissée.
+
+Considère huit bits pondérés de 1 à 128. Chaque bit actif contribue au total. Dans cette convention, un pas vaut la référence divisée par 256. Le dernier code 255 reste donc un pas sous la référence. Certains autres convertisseurs ont une loi différente.

@@ -1,0 +1,16 @@
+---
+id: "solaire"
+module: 3
+title: "Du rayonnement à la production solaire"
+minutes: 25
+term: "Irradiance"
+def: "Puissance rayonnée reçue par unité de surface, exprimée en W/m²."
+lab: ["W","Dans le projet Uno, simule la journée simplifiée fournie avec trois créneaux d’une heure.","Lis la production de chaque heure et la somme en Wh.","Réduis le rendement à 15 % puis compare la production totale."]
+fault: ["La production calculée est cent fois trop grande.","20 % correspond à 0,20. Vérifie aussi que la surface n’a pas été comptée deux fois."]
+practice: ["Combien d’énergie à 320 W constants pendant 2 h 30 ?","2 h 30 valent 2,5 h. On obtient 800 Wh, soit 0,8 kWh."]
+quiz: ["Que décrit le watt-crête d’un panneau ?","Une puissance en conditions de référence","Une énergie journalière garantie","Une capacité de stockage","La météo et le point de fonctionnement changent la puissance réelle."]
+---
+
+La puissance annoncée pour un panneau dépend de conditions de référence. Commence par estimer ce qui arrive réellement sur sa surface, puis distingue la part transformée en électricité.
+
+L’irradiance G est mesurée dans le plan des modules. On la multiplie par la surface et le rendement sous forme décimale. Le modèle ignore la température, les ombres et la courbe courant-tension. Un régulateur MPPT ajuste le point de fonctionnement pour chercher le maximum de puissance. L’énergie est l’intégrale de cette puissance dans le temps.

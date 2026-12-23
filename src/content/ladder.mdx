@@ -1,0 +1,16 @@
+---
+id: "ladder"
+module: 4
+title: "Ladder et auto-maintien"
+minutes: 30
+term: "Ladder"
+def: "Langage graphique à contacts et bobines exprimant une logique de relais."
+lab: ["O","Crée un programme LD et déclare trois BOOL internes M, A et Q, initialement faux.","Dessine M et Q normalement ouverts en parallèle, un contact A inversé commun puis la bobine Q.","En simulation, impose M seul puis relâche-le. Observe Q maintenu. Impose ensuite A avec M et vérifie la priorité à l’arrêt."]
+fault: ["La bobine ne se désactive plus après Marche.","Si le chemin de Q contourne A, la branche reste alimentée. Replace A après la jonction."]
+practice: ["Que donne un cycle avec M faux, Q vrai et A faux ?","Le retour de Q rend la branche vraie. L’arrêt non demandé laisse Q vrai."]
+quiz: ["Pourquoi placer A après les branches ?","Pour agir aussi sur le maintien","Pour mémoriser A à vie","Pour verrouiller la marche en permanence","A doit interrompre tous les chemins de commande."]
+---
+
+On souhaite que le moteur virtuel reste demandé après le relâchement de Marche. Une branche en parallèle peut reprendre le relais du bouton en utilisant la valeur précédente de la bobine Q.
+
+En Ladder, deux contacts en série signifient ET, deux chemins parallèles OU. Un contact inversé teste un bit faux. Mets Marche M en parallèle avec Q, puis la condition NON Arrêt A en série après leur jonction. La première entrée du simulateur représente déjà M OU Q. Ceci est une commande ordinaire, jamais une fonction de sécurité.

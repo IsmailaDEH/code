@@ -1,0 +1,16 @@
+---
+id: "ohm"
+module: 0
+title: "Lire un schéma et appliquer la loi d’Ohm"
+minutes: 25
+term: "Résistance"
+def: "Rapport entre tension et courant pour un conducteur ohmique à température donnée."
+lab: ["F","Crée une boucle avec une source continue et une résistance. Dans les propriétés, fixe 5 V et 500 Ω.","Survole le rectangle ou le zigzag selon le style de symboles. Compare la tension et le courant à la référence.","Édite la valeur à 1 kΩ sans déplacer les fils. Observe 5 mA."]
+fault: ["L’écran annonce un courant presque nul après la saisie de 500k.","Le suffixe k multiplie par mille. 500 kΩ ne laissent passer que 10 µA à 5 V. Remets 500 Ω."]
+practice: ["Quel composant choisir dans le modèle pour obtenir 2 mA sous 6 V ?","Isole R puis convertis 2 mA en 0,002 A. Il faut 6/0,002 = 3 000 Ω."]
+quiz: ["Que change le déplacement graphique d’un fil idéal sans déconnexion ?","Rien aux potentiels","La résistance double","La polarité s’inverse","Ce sont les nœuds reliés qui définissent le circuit idéal."]
+---
+
+Sur un plan de ville, déplacer le dessin d’une rue sans modifier ses extrémités ne change pas la destination. Un schéma électrique décrit lui aussi les connexions. Les fils idéaux d’un même nœud sont au même potentiel. Un rectangle représente ici une résistance.
+
+Suis la boucle depuis le + du générateur jusqu’au retour. La tension gagnée dans la source est perdue dans la résistance. Pour un élément ohmique, doubler la tension double le courant. L’ohm est le volt par ampère. Vérifie ton ordre de grandeur avec des kilohms et des milliampères avant de croire l’affichage.

@@ -1,0 +1,16 @@
+---
+id: "arduino"
+module: 2
+title: "Programmer une première boucle Arduino"
+minutes: 30
+term: "Microcontrôleur"
+def: "Circuit intégrant processeur, mémoire et périphériques pour piloter un système."
+lab: ["W","Ouvre un projet Arduino Uno et remplace sketch.ino par le code fourni.","Lance la simulation et repère la LED L intégrée, distincte du témoin d’alimentation.","Change seulement la seconde attente de 150 à 400 ms. La période passe à une demi-seconde."]
+fault: ["La LED reste faiblement allumée.","Vérifie pinMode en OUTPUT. En entrée, écrire HIGH peut activer une résistance de rappel interne."]
+practice: ["Avec 20 ms haut et 80 ms bas, combien de cycles en deux secondes ?","Une période vaut 0,1 s. Deux secondes contiennent vingt périodes."]
+quiz: ["Quelle fonction est répétée automatiquement ?","loop","setup","pinMode","L’environnement Arduino appelle setup au démarrage puis répète loop."]
+---
+
+Une carte Arduino Uno exécute un programme même en l’absence d’écran. Pour comprendre sa cadence, observe sa LED intégrée. Un cycle comprend l’état allumé et l’état éteint.
+
+La fonction setup prépare la broche en sortie une seule fois. La fonction loop répète les écritures HIGH et LOW. delay suspend le programme en millisecondes. Pour gérer plusieurs tâches sans attendre, on comparerait plutôt le temps courant de millis à la dernière transition. Le calcul néglige le temps des instructions.

@@ -1,0 +1,16 @@
+---
+id: "grafcet"
+module: 4
+title: "GRAFCET et tâches parallèles"
+minutes: 30
+term: "GRAFCET"
+def: "Outil de spécification du comportement séquentiel d’un système."
+lab: ["O","Traduis la spécification dans un SFC avec divergence simultanée, deux branches A et B et convergence commune.","Prévois une étape de fin par branche après ses signaux FinA et FinB. Donne à la transition commune la condition TRUE.","Valide FinA seule puis FinB. Recommence dans l’ordre inverse et observe le moment du passage commun."]
+fault: ["La suite commence après une seule fin.","Vérifie que la convergence attend bien les deux étapes. Une convergence de sélection ne synchronise pas des tâches parallèles."]
+practice: ["Deux tâches de 5 et 8 s sont rendues parallèles. Quel temps est gagné ?","On passe de 13 à 8 s si elles sont indépendantes. Le gain est de 5 s."]
+quiz: ["Pourquoi prendre le maximum des deux durées ?","Il faut attendre la dernière fin","On additionne deux distances","Une seule branche est activée","Les tâches partagent le même instant de départ."]
+---
+
+Pendant qu’un bras rentre, une caméra peut traiter l’image précédente. Les tâches sont indépendantes mais la suite exige deux confirmations. Le temps d’attente dépend alors de la plus lente.
+
+Le GRAFCET décrit ce qui est attendu. Le SFC sert à programmer un comportement sur automate. Après une transition commune, une divergence simultanée active les deux branches. La synchronisation impose que toutes les étapes amont soient actives et que la réceptivité de sortie soit vraie. Une sélection exclusive suit une autre règle.

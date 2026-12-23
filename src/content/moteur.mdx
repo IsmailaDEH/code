@@ -1,0 +1,16 @@
+---
+id: "moteur"
+module: 3
+title: "Moteur asynchrone et champ tournant"
+minutes: 30
+term: "Glissement"
+def: "Écart relatif entre la vitesse du champ tournant et celle du rotor."
+lab: ["W","Utilise l’Uno virtuel comme calculateur. Le code simule un glissement de 4 % sans connecter de moteur.","Lis la vitesse du champ puis celle du rotor à 50 Hz.","Passe à 25 Hz en gardant deux paires. Compare le rapport des vitesses."]
+fault: ["Le rotor observé est à 1 440 tr/min au lieu de 1 500.","Le modèle donne le champ. L’écart de 60 sur 1 500 représente 4 % de glissement."]
+practice: ["Quelle vitesse synchrone avec six pôles à 60 Hz ?","Six pôles forment trois paires, donc 60 × 60/3 = 1 200 tr/min."]
+quiz: ["Quelle donnée utilise le dénominateur ?","Le nombre de paires de pôles","Le nombre de phases","Le nombre total de pôles","Un tour mécanique du champ exige une période électrique par paire."]
+---
+
+Un stator triphasé produit un champ qui tourne. Ce mouvement relatif induit dans le rotor des courants dont l’interaction avec le champ crée le couple. Le rotor d’un moteur asynchrone en charge tourne un peu moins vite que le champ.
+
+Avec p paires de pôles, le champ parcourt un tour mécanique en p périodes électriques. Multiplier les tours par seconde par 60 donne les tours par minute. Le glissement vaut la différence de vitesses divisée par la vitesse synchrone. Un variateur change la fréquence et gère aussi la tension.

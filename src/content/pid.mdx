@@ -1,0 +1,16 @@
+---
+id: "pid"
+module: 4
+title: "Décomposer un régulateur PID"
+minutes: 35
+term: "PID"
+def: "Régulateur combinant action proportionnelle, intégrale et dérivée sur une erreur."
+lab: ["W","Charge le modèle thermique discret dans l’Uno virtuel. Il s’agit cette fois d’une boucle sur plusieurs pas avec intégrale actualisée.","Trace la température dans le moniteur série et compare-la à la consigne de 25 °C.","Ramène Ki à zéro. Observe l’écart final dû aux pertes puis réactive l’intégrale."]
+fault: ["La commande oscille lorsqu’une mesure bruitée change très vite.","Isole le terme dérivé. Les écarts entre échantillons amplifient le bruit. Compare la réponse sans D dans la simulation."]
+practice: ["Pour une erreur constante de 1 °C, Kp égal à 4 et les mémoires du calcul, que vaut u ?","P apporte 4 %, I apporte 2 %, D est nul. La commande vaut 6 %."]
+quiz: ["Quel terme peut corriger un écart persistant en régime stable ?","L’intégrale","La dérivée seule","Un affichage plus rapide","Une erreur constante non nulle continue d’alimenter la mémoire intégrale."]
+---
+
+Une enceinte doit rester à la consigne malgré les pertes. Mesure la température puis soustrais-la à la cible. P réagit à l’écart présent, I à l’écart accumulé et D à la vitesse de variation. Une commande négative représente ici une demande de refroidissement.
+
+Ce calcul isole un seul instant, avant saturation. La mémoire intégrale J vaut 10 °C·s et Ki vaut 0,2 % par °C·s. L’erreur précédente vaut 1 °C, le pas 1 s et Kd 0,5 %·s/°C. Dans une boucle réelle, on filtre la dérivée sensible au bruit et on empêche l’intégrale de croître inutilement lorsque la sortie sature.

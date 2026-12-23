@@ -1,0 +1,16 @@
+---
+id: "bobine"
+module: 1
+title: "Bobine et courant dans un circuit RL"
+minutes: 30
+term: "Inductance"
+def: "Coefficient liant la tension d’une bobine idéale à la dérivée de son courant."
+lab: ["F","Place une source de 2 V, un interrupteur, 20 Ω et 40 mH en série.","Ajoute la bobine à l’oscilloscope et sélectionne le courant. Ferme dans la simulation.","Lis environ 63 mA après 2 ms et presque 100 mA après 10 ms. Recommence avec 80 mH."]
+fault: ["Le courant final ne double pas avec l’inductance.","L modifie le temps de montée. La résistance fixe la limite en continu."]
+practice: ["Que devient τ si R et L doublent simultanément ?","Le rapport L/R est inchangé. Le courant final, lui, est divisé par deux."]
+quiz: ["Quelle grandeur reste continue sous tension finie dans L idéale ?","Le courant","Sa dérivée","La tension à ses bornes","Un saut instantané de courant exigerait une tension impulsionnelle."]
+---
+
+Une bobine résiste aux variations de courant comme une masse résiste aux changements de vitesse. Son champ magnétique emmagasine de l’énergie et retarde la montée du courant.
+
+À la fermeture d’une boucle RL initialement au repos, la tension est d’abord portée par L. Ensuite la chute dans R augmente et la pente du courant diminue. La constante de temps τ donne l’échelle de cet établissement exponentiel. En régime continu établi, le courant est U/R. À l’ouverture, une variation rapide peut créer une forte surtension.

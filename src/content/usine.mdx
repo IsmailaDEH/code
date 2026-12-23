@@ -1,0 +1,16 @@
+---
+id: "usine"
+module: 6
+title: "Station 3 · Superviser la mini-usine"
+minutes: 45
+term: "Cadence"
+def: "Nombre de produits terminés par unité de temps."
+lab: ["B","Simule dans Webots les temps de fin des dix premiers cycles puis compte les pièces complètes en une heure.","Dans Flux, démarre la mini-usine avec les valeurs de référence. Contrôle les états et le premier retour à 7 s.","Teste l’arrêt durant le transport puis durant la prise. Réarme, relance et exporte le journal CSV. Vérifie la cadence avec 4 s de transfert et 4 s de bras."]
+fault: ["L’écran affiche 900 pièces/h pour les durées de référence.","Le calcul utilise seulement le maximum de 3 et 4 s. Ici les phases ne se chevauchent pas, il faut leur somme."]
+practice: ["Avec 10 min d’arrêt dans l’heure et 7 s par pièce, combien de cycles complets restent possibles sur les 50 min continues ?","3 000/7 = 428,57. Seuls 428 cycles peuvent être entièrement terminés."]
+quiz: ["Quel scénario atteint l’objectif théorique de 500 pièces/h ?","3 s de tapis et 4 s de bras","4 s de tapis et 4 s de bras","6 s de tapis et 3 s de bras","Un cycle doit durer au maximum 7,2 s. Seul le premier reste en dessous."]
+---
+
+Réunis le tapis, la cellule, la pince, le bras et un écran de supervision. L’objectif de recette est de terminer au moins 500 pièces par heure théorique, sans chevauchement des mouvements et sans redémarrage spontané.
+
+Dans ce scénario, le transfert et la manipulation sont en série. Divise la durée disponible par la somme des deux durées puis conserve le nombre entier inférieur. La cadence est une borne idéale sans arrêt, rebut ni chargement. Vérifie d’abord un cycle, puis plusieurs. Compare temps mesuré et prédiction, provoque les deux pannes et archive le journal de recette.

@@ -1,0 +1,16 @@
+---
+id: "sfc"
+module: 4
+title: "SFC et étapes d’un cycle"
+minutes: 30
+term: "SFC"
+def: "Sequential Function Chart, langage de commande organisé en étapes, actions et transitions."
+lab: ["O","Crée un programme SFC avec une étape initiale Attente et une étape Avance.","Utilise les BOOL Depart puis Arrivee comme conditions des transitions aller et retour. Associe une action normale à Avance.","Suis les étapes actives en simulant les deux événements séparément. Relâche Depart avant le retour."]
+fault: ["La ligne redémarre immédiatement après le retour.","La condition de départ est encore vraie. Prévois une nouvelle demande explicite et un état de repos."]
+practice: ["Une transition vraie peut-elle déclencher une étape si son amont est inactif ?","Non. La réceptivité est vraie mais la transition n’est pas validée par l’étape précédente."]
+quiz: ["Que conserve une étape active ?","L’état courant de la séquence","Une force mécanique","La valeur de la tension secteur","C’est une mémoire de la phase de fonctionnement."]
+---
+
+Plutôt qu’une longue suite de conditions, décris le cycle par ce que fait la ligne maintenant. Une seule étape est active à la fois dans cette séquence simple.
+
+Une étape peut porter une action. La transition qui la suit est franchie si l’étape est active et si la réceptivité devient vraie. Elle désactive l’étape précédente et active la suivante. L’activation d’une action normale cesse avec son étape. Les actions mémorisées nécessitent une remise à zéro distincte.

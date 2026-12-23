@@ -1,0 +1,16 @@
+---
+id: "vision"
+module: 5
+title: "Vision et estimation de profondeur"
+minutes: 35
+term: "Focale en pixels"
+def: "Échelle qui relie angles optiques et distances sur le plan image."
+lab: ["B","Lance la projection d’une cible frontale de 5 cm dans le contrôleur. Compare les largeurs à trois profondeurs.","Simule une erreur de contour de deux pixels en ajoutant 2 à la largeur avant inversion.","Observe comment l’erreur de distance augmente lorsque la cible devient petite."]
+fault: ["La distance estimée augmente lorsque la pièce pivote sur place.","La largeur projetée diminue avec l’inclinaison. Le modèle frontal interprète ce raccourcissement comme un éloignement."]
+practice: ["Une pièce large de 5 cm mesure 30 px avec f à 600 px. À quelle profondeur est-elle ?","Z = 600 × 5/30, soit 100 cm dans cette géométrie."]
+quiz: ["Que se passe-t-il quand on double la distance ?","La largeur image est divisée par deux","Elle double","Elle reste constante","La projection varie comme l’inverse de la profondeur."]
+---
+
+Une boîte connue occupe moins de pixels quand elle s’éloigne. Un modèle de caméra à trou minuscule permet de quantifier cette perspective grâce à deux triangles semblables.
+
+La largeur réelle W et la profondeur Z doivent partager la même unité. Leur rapport multiplie la focale exprimée en pixels. Une mesure inverse permet d’estimer Z si W est connue. La cible doit être de face et l’image corrigée de la distorsion. Une seule image sans taille connue ne donne pas une échelle absolue.
