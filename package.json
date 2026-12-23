@@ -13,7 +13,8 @@
     "check-links": "node scripts/links.mjs",
     "portable": "node scripts/portable.mjs",
     "webkit": "node tests/webkit.mjs",
-    "ateliers": "tsx tests/ateliers.ts"
+    "ateliers": "tsx tests/ateliers.ts",
+    "pages": "node scripts/pages.mjs && node tests/pages.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^4.4.2",

@@ -5,3 +5,5 @@
 - [x] Documenter la consultation et les commandes de reconstruction.
 - [x] Valider la copie autonome et ses contrôles de contenu.
 - [x] Envoyer le projet sur GitHub puis vérifier le contenu distant.
+- [x] Préparer la consultation directe sous /code/ et vérifier les cours en ligne et sans connexion.
+- [x] Activer GitHub Pages et rendre la formation directement accessible depuis le dépôt.

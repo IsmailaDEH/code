@@ -1,5 +1,7 @@
 # Flux · De l’électronique à la robotique
 
+**[Ouvrir Flux dans le navigateur](https://ismailadeh.github.io/code/)** · [Première leçon](https://ismailadeh.github.io/code/#lecon/charge) · [Mini-usine](https://ismailadeh.github.io/code/#atelier) · [Recueil PDF](https://ismailadeh.github.io/code/fiches/flux.pdf)
+
 Formation interactive autonome en français. Les sept modules regroupent 52 leçons, 52 fiches A4 et sept examens. Temps de travail indicatif de 25 h 30 hors examens. Aucune inscription et aucune clé ne sont requises pour utiliser Flux.
 
 ## Télécharger la formation
@@ -8,8 +10,8 @@ Ouvre le menu **Code** de GitHub, choisis **Download ZIP** puis décompresse le 
 
 ## Ouvrir la livraison
 
-- Sur Mac, décompresse le dossier et ouvre **Flux.html** dans Safari. Tout est intégré, y compris les formules, les schémas, les exercices et les PDF. Conserve le fichier au même endroit pour limiter les changements de contexte de stockage. Le dossier **site** est la version web installable. Le dossier **src** contient le code et les leçons. Les commandes de reconstruction se lancent à la racine du dépôt.
-- Sur iPhone, ouvre le site dans Safari depuis une adresse HTTPS qui héberge le contenu du dossier **site** à la racine du domaine. Partage la page, sélectionne **Sur l’écran d’accueil**, puis ouvre l’icône une première fois avec une connexion. Dans le menu, attends **Disponible hors ligne**. Essaie ensuite une leçon en mode avion. Le navigateur peut libérer son cache en cas de manque d’espace. Le dépôt GitHub seul ne fournit pas de site HTTPS installable. Garde une copie locale du dossier et du PDF.
+- Sur Mac, ouvre [Flux dans Safari](https://ismailadeh.github.io/code/). Pour garder une copie indépendante, décompresse le dossier et ouvre **Flux.html**. Tout est intégré, y compris les formules, les schémas, les exercices et les PDF. Conserve le fichier au même endroit pour limiter les changements de contexte de stockage. Le dossier **site** est la version web installable. Le dossier **src** contient le code et les leçons. Les commandes de reconstruction se lancent à la racine du dépôt.
+- Sur iPhone, ouvre [Flux dans Safari](https://ismailadeh.github.io/code/). Partage la page, sélectionne **Sur l’écran d’accueil**, puis ouvre l’icône une première fois avec une connexion. Dans le menu, attends **Disponible hors ligne**. Essaie ensuite une leçon en mode avion. Le navigateur peut libérer son cache en cas de manque d’espace. Garde une copie locale du dossier et du PDF.
 - Pour lire sans installation sur iPhone, enregistre **site/fiches/flux.pdf** dans Fichiers ou Livres. L’aperçu de Fichiers ne remplace pas Safari pour exécuter une application JavaScript.
 - Pour une copie locale servie sur Mac avec Python 3, exécute la commande suivante depuis le dossier décompressé puis ouvre [la formation dans le navigateur](http://127.0.0.1:4173). Arrête le serveur avec Ctrl+C.
 
@@ -56,4 +58,8 @@ Le build exécute les tests de contenu et de calcul, compile le site statique pu
 | `node tests/portable.mjs` | Lecture dans Chromium de la copie autonome en mémoire sans réseau |
 | `WEBKIT=1 node tests/portable.mjs` | Ajoute l’ouverture directe du fichier local dans WebKit |
 
-La version serveur attend la racine d’une origine dédiée. Pour l’installation hors ligne, utilise HTTPS ou localhost. Le service worker ne prend pas en charge les sites externes. Le code applicatif se trouve dans src/components, les contenus dans src/content, les modèles dans src/models.ts et src/machine.ts, les programmes des ateliers dans src/workshops.ts. La distribution utilise les licences de ses dépendances et polices fournies dans NOTICES.txt.
+## Publier sur GitHub Pages
+
+Après `pnpm build`, la commande `pnpm pages` prépare la version adaptée au chemin `/code/` et vérifie les cours et les PDF après coupure du réseau. Le chemin du dossier produit est inscrit dans `release/pages-path.txt`. Publie son contenu complet, y compris `.nojekyll`, à la racine de la branche `gh-pages`. La branche `main` conserve les sources. Un changement sur `main` seul ne met pas à jour la version en ligne.
+
+Le dossier **site** conserve la version à la racine d’une origine dédiée. Pour l’installation hors ligne, utilise HTTPS ou localhost. Le service worker ne prend pas en charge les sites externes. Le code applicatif se trouve dans src/components, les contenus dans src/content, les modèles dans src/models.ts et src/machine.ts, les programmes des ateliers dans src/workshops.ts. La distribution utilise les licences de ses dépendances et polices fournies dans NOTICES.txt.

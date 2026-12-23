@@ -14,14 +14,14 @@ const types = {
   '.woff2': 'font/woff2',
   '.pdf': 'application/pdf',
 }
-export async function server() {
+export async function server(root = 'dist') {
   const http = createServer(async (req, res) => {
     const full = path.resolve(
-      'dist',
-      '.' + (req.url === '/' ? '/index.html' : decodeURIComponent(req.url.split('?')[0])),
+      root,
+      '.' + decodeURIComponent(req.url.split('?')[0]).replace(/\/$/, '/index.html'),
     )
     try {
-      if (!full.startsWith(path.resolve('dist') + path.sep)) throw Error()
+      if (!full.startsWith(path.resolve(root) + path.sep)) throw Error()
       const data = await readFile(full)
       res.writeHead(200, { 'Content-Type': types[path.extname(full)] || 'application/octet-stream' })
       res.end(data)
